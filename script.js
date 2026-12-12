@@ -17,7 +17,7 @@ const PROFILE = {
         index: "01",
         tag: "ABOUT ME",
         title: "我的自介",
-        desc: "性格属性、当下审美切片、日常偏好与个人社交坐标。",
+        desc: "关于我的一些碎片",
         action: "进入档案"
       },
       {
@@ -25,7 +25,7 @@ const PROFILE = {
         index: "02",
         tag: "COMMISSIONS",
         title: "稿件相关",
-        desc: "接稿排期、擅长风格、约稿流程与合作注意事项。",
+        desc: "接 MMD 渲染，随缘接",
         action: "查看详情"
       },
       {
@@ -33,147 +33,127 @@ const PROFILE = {
         index: "03",
         tag: "TECH SUPPORT",
         title: "技术支持",
-        desc: "技术栈、可提供的开发/设计支持与沟通方式。",
+        desc: "折腾的小东西都在这",
         action: "了解支持"
       }
     ]
   },
   commissions: {
     title: "稿件相关",
-    desc: "关于约稿、创作节奏与合作方式的轻柔说明",
-    status: "当前可接稿",
+    desc: "",
+    status: "随缘接稿喵",
     cards: [
       {
         kicker: "SCOPE · 接稿范围",
-        title: "擅长方向与类型",
+        title: "PMX 模型 · MMD 视频渲染",
         items: [
-          "擅长清透、留白与空气感较强的视觉或设定向创作",
-          "支持头像、半身、封面及氛围感定制稿件",
-          "不接超急单与风格跨度过大的临摹向需求"
+          "承接基于 PMX 模型格式的 MMD 视频渲染、光影与镜头调色",
+          "需单主自备合规可用的 PMX 模型、动作（VMD）或参考氛围",
+          "具体渲染风格与成片规格可先带参考沟通确认"
         ]
       },
       {
         kicker: "PROCESS · 合作流程",
-        title: "约稿与排期步骤",
+        title: "先做后付 · 轻松推进",
         items: [
-          "沟通灵感与参考图，确认排期与报价",
-          "确认意向后进入草稿阶段，节点式推进",
-          "成稿微调确认并交付高清源文件"
+          "带模型与需求敲窗确认可行性，沟通好后直接开工",
+          "采用「先做后付」模式，完成渲染并预览确认后再结算",
+          "确认收款后交付无水印高清成品视频"
         ]
       },
       {
         kicker: "NOTICE · 约稿须知",
-        title: "沟通与版权说明",
+        title: "随缘排单 · 友情提示",
         items: [
-          "草稿阶段可大改，成稿后仅做微调",
-          "默认非商用展示，商用或买断请提前说明"
+          "猫猫比较慵懒，排单与工期全凭心情与灵感，不接死线超急单",
+          "先做后付基于彼此信任，请勿跑单；模型及素材版权需单主自行确认"
         ]
       },
       {
         kicker: "CONTACT · 约稿联系",
         title: "如何发起约稿",
         items: [
-          "发送设定图与简短需求至邮箱或社交私信",
-          "通常在 24 小时内回复确认排期"
+          "微信：bouhedunyu / QQ：3273497804",
+          "带上 PMX 模型说明与想要的氛围，看到就会回复"
         ]
       }
     ],
-    // 单主展示空位（后续只需填入 imageUrl 即可显示作品图，留空则显示画框占位）
+    // 单主展示（填入 imageUrl 即可显示作品图，去掉多余标签与小字）
     showcases: [
       {
-        slot: "SLOT · 01",
-        client: "单主展示位 01",
-        tag: "氛围插画",
-        note: "清透海盐色系设定稿件展示位置",
-        imageUrl: ""
+        slot: "01",
+        client: "单主展示 01",
+        imageUrl: "./assets/showcase-1.jpg"
       },
       {
-        slot: "SLOT · 02",
-        client: "单主展示位 02",
-        tag: "头像定制",
-        note: "可展示成稿局部与单主反馈",
-        imageUrl: ""
+        slot: "02",
+        client: "单主展示 02",
+        imageUrl: "./assets/showcase-2.jpg"
       },
       {
-        slot: "SLOT · 03",
-        client: "单主展示位 03",
-        tag: "视觉设计",
-        note: "可随时在配置中追加更多展位",
-        imageUrl: ""
+        slot: "03",
+        client: "单主展示 03",
+        imageUrl: "./assets/showcase-3.jpg"
       }
     ]
   },
   support: {
     title: "技术支持",
-    desc: "写一些干净、带点呼吸感的网页与创意原型",
+    desc: "平时折腾的小工具与项目 · 交流请联系微信 bouhedunyu / QQ 3273497804",
     status: "随时沟通",
-    cards: [
-      {
-        kicker: "STACK · 擅长领域",
-        title: "技术栈与方向",
-        items: [
-          "前端交互网页设计与动效打磨",
-          "轻量工具脚本与创意原型开发"
-        ]
-      },
-      {
-        kicker: "SERVICES · 支持方式",
-        title: "可提供协助",
-        items: [
-          "问题排查与设计实现建议",
-          "个人主页 / 展示型小站定制"
-        ]
-      },
-      {
-        kicker: "REACH · 沟通说明",
-        title: "如何联系",
-        items: [
-          "附带截图或理想中的参考感觉",
-          "支持远程异步、轻松的沟通节奏"
-        ]
-      }
-    ],
-    // 技术项目展示空位（填入 imageUrl 与 url 即可展示截图并支持点击查看详情）
+    cards: [],
+    customService: {
+      title: "定制化服务",
+      desc: "想做本地小工具、桌面启动器、自动化脚本或专属个人网页，都可以带想法来聊。",
+      contacts: [
+        { label: "复制微信 · bouhedunyu", copyText: "bouhedunyu" },
+        { label: "复制 QQ · 3273497804", copyText: "3273497804" }
+      ]
+    },
+    // 技术项目展示（填入 imageUrl 与 url 即可展示截图并支持跳转）
     projects: [
       {
         slot: "PROJECT · 01",
-        title: "项目名称 01",
-        tag: "技术栈",
-        note: "一句话介绍这个项目解决的问题或核心亮点，点击可展开完整项目详情。",
-        detail: "这里放项目的完整背景介绍、设计思路或技术方案说明（待填入你的真实项目详情）。",
+        title: "盲水印工作台",
+        tag: "Python / Web / Android",
+        note: "本地图片盲水印工具，计算全部在本机完成，支持电脑网页端、手机扫码及安卓离线版。",
+        detail: "基于 blind_watermark 补全的本地可视化工作台，提供纯标准库 Web 界面、零依赖 numpy 轻内核以及 Kotlin + Compose 安卓原生工程，图片不出设备即可完成盲水印嵌入与提取。",
         highlights: [
-          "核心亮点 / 实现功能一（待补充）",
-          "核心亮点 / 性能优化或架构特点二（待补充）"
+          "支持中文与 emoji 水印，嵌入后自动记录并回填 wm_shape",
+          "电脑本机运行、局域网手机扫码、安卓离线 APK 三种使用方式",
+          "全链路本地处理，图片不上传云端"
         ],
-        imageUrl: "",
+        imageUrl: "./assets/project-bwm.png",
         url: "",
         linkLabel: "访问项目"
       },
       {
         slot: "PROJECT · 02",
-        title: "项目名称 02",
-        tag: "技术栈",
-        note: "一句话介绍这个项目解决的问题或核心亮点，点击可展开完整项目详情。",
-        detail: "这里放项目的完整背景介绍、设计思路或技术方案说明（待填入你的真实项目详情）。",
+        title: "Lv2Shader 控制器",
+        tag: "MMD / Shader / Desktop",
+        note: "winglayer Lv1 & Lv2 Shader 1.3 参数控制器，可导入 PMX 模型实时预览并导出 .fx 文件。",
+        detail: "把原本需要手改代码的 MMD Shader 参数做成了可视化桌面控制器，内置纯 CPU 软光栅预览，支持直接读取 PMX 真实网格与贴图，调节阴影色、光源、明暗带与自阴影后直接导出可用配置。",
         highlights: [
-          "核心亮点 / 实现功能一（待补充）",
-          "核心亮点 / 性能优化或架构特点二（待补充）"
+          "支持导入 PMX 模型按真实网格与贴图实时看着色",
+          "一键导出可直接放进 MMD + MME 使用的 .fx 变体文件",
+          "单文件桌面启动器，开箱即用不依赖额外环境"
         ],
-        imageUrl: "",
+        imageUrl: "./assets/project-lv2.png",
         url: "",
         linkLabel: "访问项目"
       },
       {
         slot: "PROJECT · 03",
-        title: "项目名称 03",
-        tag: "技术栈",
-        note: "一句话介绍这个项目解决的问题或核心亮点，点击可展开完整项目详情。",
-        detail: "这里放项目的完整背景介绍、设计思路或技术方案说明（待填入你的真实项目详情）。",
+        title: "求职快 (JobQuick)",
+        tag: "Python / AI / Desktop",
+        note: "本地智能求职辅助软件，结合大模型实现岗位筛选、环境调查、简历优化与多端协同。",
+        detail: "面向招聘平台的本地辅助工具，通过规则过滤与大模型深度评估自动分流岗位，并在电脑端执行沟通的同时通过手机端接收提醒和审批敏感操作。",
         highlights: [
-          "核心亮点 / 实现功能一（待补充）",
-          "核心亮点 / 性能优化或架构特点二（待补充）"
+          "混合筛选与工作环境风险提示，高分自动入队、中等分数待确认",
+          "电脑端执行 + 手机端红线审批与人工接管让位机制",
+          "支持导入旧简历自动润色，并导出 PDF / Word 与纯文本双格式"
         ],
-        imageUrl: "",
+        imageUrl: "./assets/project-jobquick.png",
         url: "",
         linkLabel: "访问项目"
       }
@@ -185,7 +165,7 @@ const PROFILE = {
   avatarUrl: "./assets/avatar.jpg", // 已默认关联你的自设图，留空则显示抽象光影球
   handle: "@wnsh259854",
   subtitle: "？！猫猫？！",
-  manifesto: "“像午后加冰的海盐柠檬水，在清透与松弛之间慢慢冒泡。”",
+  manifesto: "“薄荷炖鱼是薄荷猫猫！”",
 
   // 01. 核心属性标签（accent: true 会用强调色高亮）
   traits: [
@@ -198,34 +178,90 @@ const PROFILE = {
 
   // 01-B. 趣味属性刻度条（percent: 0~100）
   spectrums: [
-    { left: "理性秩序", right: "感性直觉", percent: 68, display: "68% 感性" },
-    { left: "独处充电", right: "人群社交", percent: 28, display: "72% I人" },
-    { left: "极简留白", right: "信息丰沛", percent: 24, display: "极简派" },
-    { left: "白日行动", right: "深夜创作", percent: 84, display: "夜行性" }
+    { left: "理性秩序", right: "感性直觉", percent: 82, display: "82% 感性" },
+    { left: "独处充电", right: "人群社交", percent: 78, display: "78% E人" },
+    { left: "按部就班", right: "天马行空", percent: 74, display: "脑洞大开" },
+    { left: "早睡早起", right: "深夜灵感", percent: 88, display: "夜行猫猫" }
   ],
+
+  // 02-A. 循环音乐配置（支持放入 ./assets/music.mp3 与双语时间轴歌词）
+  music: {
+    title: "コンパクトミラー",
+    sub: "kiwano · 轻柔循环中",
+    audioUrl: "./assets/music.mp3",
+    defaultVolume: 0.14, // 默认轻柔小音量（14%）
+    lyrics: [
+      { time: 0, jp: "コンパクトミラー", zh: "kiwano" },
+      { time: 9.776, jp: "あいつは相当悪いやつだとわかった", zh: "我早就知道那个人相当糟糕了" },
+      { time: 14.115, jp: "「一目惚れだったの?」", zh: "「是一见钟情吗？」" },
+      { time: 19.018, jp: "たまたま電車で一緒になるまでは", zh: "直到在电车上偶然相遇之前" },
+      { time: 22.571, jp: "だいぶ毛嫌いしてたのよ", zh: "我都不由得有些讨厌他" },
+      { time: 27.938, jp: "「クラスの中心にいるようなタイプね」", zh: "「应该是班里中心的那种人吧」" },
+      { time: 32.612, jp: "人当たりいいけど", zh: "虽然人缘很好" },
+      { time: 36.842, jp: "この先あいつに会う子に忠告よ", zh: "但我想对接下来遇到他的人说" },
+      { time: 40.974, jp: "お願い!夢中にならないで!", zh: "拜托了!不要被他迷住!" },
+      { time: 45.231, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 47.712, jp: "やきもちみたいなものです", zh: "有点像嫉妒的感觉" },
+      { time: 50.075, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 52.079, jp: "距離を置く程気になるのよ", zh: "越疏远他心里就越在意。" },
+      { time: 54.545, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 56.756, jp: "って鏡の私が聞くの なんで", zh: "为什么我问着镜子里的自己啊" },
+      { time: 60.478, jp: "", zh: "" },
+      { time: 73.358, jp: "あいつのだんだん悪いとこが似てきた", zh: "他的缺点也渐渐变得和我相似了" },
+      { time: 77.866, jp: "「例えばどんなとこ?」", zh: "「比如哪些地方?」" },
+      { time: 82.122, jp: "なんでもだらしなく許すとこなんて", zh: "对什么都很散漫的地方" },
+      { time: 86.161, jp: "だいぶ抵抗してたのに", zh: "明明我之前很抵触 这些" },
+      { time: 91.051, jp: "「似るべくして", zh: "「注定相似的两个人" },
+      { time: 93.058, jp: "似てきた2人に見えるわ」", zh: "看起来越发相似 」" },
+      { time: 95.719, jp: "タイムマシーンとかで", zh: "如果能通过时光机什么的" },
+      { time: 100.174, jp: "昔の私に会えたら伝えるわ", zh: "见到过去的自己我会告诉她" },
+      { time: 104.582, jp: "絶対警戒はほどくなよ", zh: "绝对要时刻保持警惕哦" },
+      { time: 109.094, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 111.111, jp: "これは別れる準備よ", zh: "这是为了分别的准备" },
+      { time: 113.530, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 115.518, jp: "楽な方へと逃げちゃう様な", zh: "像是为了轻松而逃避了一样" },
+      { time: 118.162, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 120.196, jp: "あいつが好きな私が嫌なの", zh: "我讨厌喜欢他的那个我" },
+      { time: 124.306, jp: "", zh: "" },
+      { time: 144.901, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 147.554, jp: "しばらくひきづったのよ", zh: "拖了一段时间" },
+      { time: 149.617, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 151.790, jp: "月日が過去を散らかしてくの", zh: "时光让过去都变得混乱不堪" },
+      { time: 154.567, jp: "「好きじゃないんじゃない?」", zh: "「应该不喜欢吧 ?」" },
+      { time: 156.306, jp: "あいつのそばにいたのは", zh: "在那个人的身边的是" },
+      { time: 158.525, jp: "「好きなんじゃない」", zh: "「应该是喜欢的吧 」" },
+      { time: 159.973, jp: "鏡にうつった私だけだったの", zh: "镜子里的只有我一个人" },
+      { time: 167.616, jp: "", zh: "" },
+      { time: 181.624, jp: "「お似合いだったのに", zh: "「明明应该很合适的" },
+      { time: 183.795, jp: "寂しくなるね」", zh: "变得有些寂寞了呢」" },
+      { time: 186.046, jp: "慰めに傷つく柄じゃないわ", zh: "我并非是会被安慰伤到的类型" },
+      { time: 190.465, jp: "「このまま2人は二度と会わなくなるね」", zh: "「这样下去2个人就不会再见面了吧」" }
+    ]
+  },
 
   // 02. 当下切片（审美、音乐、书影、坐标等）
   curations: [
     {
+      type: "music",
       kicker: "ON REPEAT",
       spinning: true,
-      main: "坂本龙一 — Merry Christmas Mr. Lawrence",
-      sub: "工作或发呆时的循环背景音"
-    },
-    {
-      kicker: "READING / FILM",
-      main: "《阴翳礼赞》· 谷崎润一郎",
-      sub: "最近着迷于光影、材质与克制的表达"
+      main: "コンパクトミラー",
+      sub: "点击播放 · 默认轻柔音量"
     },
     {
       kicker: "CURRENTLY INTO",
-      main: "手工书装帧 · 胶片扫描",
-      sub: "周末常去独立书店和旧物市集"
+      main: "海盐 · 酸甜 · 慵懒",
+      sub: "偏爱清透的配色、气泡水和懒洋洋的午后"
     },
     {
-      kicker: "BASE & MOOD",
-      main: "31.23° N · 多云微风",
-      sub: "保持好奇，保持松弛"
+      kicker: "ENERGY & STATE",
+      main: "间歇性热情 · 充电中",
+      sub: "电量较为疲倦，但遇到喜欢的事还是会发光"
+    },
+    {
+      kicker: "VIBE & MOOD",
+      main: "猫猫观察站 · 慢悠悠冒泡",
+      sub: "不赶时间，按自己的节奏生活"
     }
   ],
 
@@ -300,6 +336,7 @@ function renderProfile() {
   renderShowcases(PROFILE.commissions?.showcases);
   renderInfoSubpage("support", PROFILE.support);
   renderProjects(PROFILE.support?.projects);
+  renderCustomService(PROFILE.support?.customService);
 
   document.getElementById("archive-id").textContent = PROFILE.archiveId;
   document.getElementById("display-name").textContent = PROFILE.name;
@@ -353,8 +390,34 @@ function renderProfile() {
   // 当下切片
   const curationGrid = document.getElementById("curation-grid");
   curationGrid.innerHTML = PROFILE.curations
-    .map(
-      (item) => `
+    .map((item) => {
+      if (item.type === "music") {
+        const volPct = Math.round((PROFILE.music?.defaultVolume ?? 0.16) * 100);
+        return `
+        <article class="curation-card is-music-card">
+          <div class="curation-kicker">
+            <span class="vinyl-spin" id="music-vinyl">◎</span>
+            <span>${item.kicker}</span>
+          </div>
+          <div class="curation-main">${PROFILE.music?.title || item.main}</div>
+          <div class="music-controls">
+            <div class="music-bar-row">
+              <button class="music-play-btn" id="music-play-btn" type="button" aria-label="播放或暂停">▶</button>
+              <div class="music-progress" id="music-progress" title="点击调节进度">
+                <div class="music-progress-fill" id="music-progress-fill"></div>
+              </div>
+            </div>
+            <div class="music-meta-row">
+              <span id="music-time">00:00 / 00:00</span>
+              <div class="music-vol-wrap">
+                <span id="music-vol-label">VOL ${volPct}%</span>
+                <input class="music-vol-slider" id="music-vol-slider" type="range" min="0" max="100" value="${volPct}" aria-label="音量" />
+              </div>
+            </div>
+          </div>
+        </article>`;
+      }
+      return `
       <article class="curation-card">
         <div class="curation-kicker">
           ${item.spinning ? `<span class="vinyl-spin">◎</span>` : ""}
@@ -362,8 +425,8 @@ function renderProfile() {
         </div>
         <div class="curation-main">${item.main}</div>
         <div class="curation-sub">${item.sub}</div>
-      </article>`
-    )
+      </article>`;
+    })
     .join("");
 
   // 链接列表
@@ -412,10 +475,13 @@ function renderProfile() {
 function renderInfoSubpage(prefix, data) {
   if (!data) return;
   document.getElementById(`${prefix}-title`).textContent = data.title;
-  document.getElementById(`${prefix}-desc`).textContent = data.desc;
+  const descEl = document.getElementById(`${prefix}-desc`);
+  descEl.textContent = data.desc || "";
+  descEl.hidden = !data.desc;
   document.getElementById(`${prefix}-status`).textContent = data.status;
 
   const container = document.getElementById(`${prefix}-cards`);
+  if (!container || !Array.isArray(data.cards)) return;
   container.innerHTML = data.cards
     .map(
       (card) => `
@@ -441,23 +507,58 @@ function renderShowcases(showcases) {
         <div class="showcase-frame ${item.imageUrl ? "has-image" : ""}">
           ${
             item.imageUrl
-              ? `<img src="${item.imageUrl}" alt="${item.client}" loading="lazy" />`
+              ? `<img src="${item.imageUrl}" alt="${item.client || item.slot}" loading="lazy" />`
               : `<div class="showcase-placeholder">
                   <span class="showcase-slot-id">${item.slot}</span>
                   <span class="showcase-slot-tip">待放入单主作品图</span>
                 </div>`
           }
         </div>
-        <div class="showcase-meta">
-          <div class="showcase-top">
-            <h3 class="showcase-client">${item.client}</h3>
-            <span class="showcase-tag">${item.tag}</span>
-          </div>
-          <p class="showcase-note">${item.note}</p>
-        </div>
+        ${
+          item.client
+            ? `<div class="showcase-meta">
+                <h3 class="showcase-client">${item.client}</h3>
+              </div>`
+            : ""
+        }
       </article>`
     )
     .join("");
+}
+
+function renderCustomService(data) {
+  const container = document.getElementById("support-custom");
+  if (!container || !data) return;
+
+  container.innerHTML = `
+    <div class="custom-service-info">
+      <h3 class="custom-service-title">${data.title}</h3>
+      <p class="custom-service-desc">${data.desc}</p>
+    </div>
+    <div class="custom-service-actions">
+      ${(data.contacts || [])
+        .map(
+          (c) => `
+          <button class="custom-copy-btn" type="button" data-copy="${c.copyText}">
+            <span>${c.label}</span>
+            <span>⧉</span>
+          </button>`
+        )
+        .join("")}
+    </div>
+  `;
+
+  container.querySelectorAll("[data-copy]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const text = btn.getAttribute("data-copy");
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(`已复制：${text}`);
+      } catch {
+        showToast(`请手动复制：${text}`);
+      }
+    });
+  });
 }
 
 function renderProjects(projects) {
@@ -546,7 +647,7 @@ function openProjectModal(project) {
         <span>${project.linkLabel || "访问项目"}</span>
         <span>↗</span>
       </a>`
-    : `<span class="modal-link-empty">待填入项目链接（支持 GitHub / 在线演示地址）</span>`;
+    : `<span class="modal-link-empty">本地工具项目 · 欢迎交流体验</span>`;
 
   modal.hidden = false;
   document.body.style.overflow = "hidden";
@@ -750,6 +851,7 @@ function initIntro() {
     entered = true;
     overlay.classList.add("is-leaving");
     window.removeEventListener("keydown", onKeyDown);
+    window.dispatchEvent(new CustomEvent("enterhome"));
 
     setTimeout(() => {
       document.body.classList.remove("is-intro-active");
@@ -881,3 +983,153 @@ initIntro();
 initNavigation();
 initSupportParallax();
 initProjectModal();
+initMusicPlayer();
+
+// 轻柔音乐播放器与主背景歌词同步
+function initMusicPlayer() {
+  const audio = document.getElementById("bg-audio");
+  const playBtn = document.getElementById("music-play-btn");
+  const vinyl = document.getElementById("music-vinyl");
+  const progressBar = document.getElementById("music-progress");
+  const progressFill = document.getElementById("music-progress-fill");
+  const timeEl = document.getElementById("music-time");
+  const volSlider = document.getElementById("music-vol-slider");
+  const volLabel = document.getElementById("music-vol-label");
+  const lyricWrap = document.getElementById("ambient-lyric-wrap");
+  const lyricLine = document.getElementById("ambient-lyric-line");
+  const lyricSub = document.getElementById("ambient-lyric-sub");
+  const lyricNext = document.getElementById("ambient-lyric-next");
+  const lyricWave = document.getElementById("lyric-wave");
+  const topMusicBtn = document.getElementById("music-top-toggle");
+  const topMusicLabel = document.getElementById("top-music-label");
+
+  if (!audio || !playBtn) return;
+
+  const cfg = PROFILE.music || {};
+  const lyrics = Array.isArray(cfg.lyrics) ? cfg.lyrics : [];
+  let lastKey = "";
+
+  if (cfg.audioUrl) {
+    audio.src = cfg.audioUrl;
+  }
+  audio.volume = typeof cfg.defaultVolume === "number" ? cfg.defaultVolume : 0.14;
+
+  const formatTime = (sec) => {
+    if (!Number.isFinite(sec) || sec < 0) return "00:00";
+    const m = String(Math.floor(sec / 60)).padStart(2, "0");
+    const s = String(Math.floor(sec % 60)).padStart(2, "0");
+    return `${m}:${s}`;
+  };
+
+  const setAmbientLyric = (jp, zh = "", nextJp = "") => {
+    if (!lyricWrap || !lyricLine) return;
+    const key = `${jp}||${zh}||${nextJp}`;
+    if (key === lastKey) return;
+    lastKey = key;
+
+    lyricWrap.classList.add("is-switching");
+    setTimeout(() => {
+      if (jp || zh) {
+        lyricLine.textContent = jp;
+        if (lyricSub) lyricSub.textContent = zh;
+      } else {
+        lyricLine.textContent = "· · ·";
+        if (lyricSub) lyricSub.textContent = "间奏留白中";
+      }
+      if (lyricNext) {
+        lyricNext.textContent = nextJp ? `Next · ${nextJp}` : "";
+      }
+      lyricWrap.classList.remove("is-switching");
+    }, 200);
+  };
+
+  // 初始显示歌名与下一句
+  if (lyrics.length > 0) {
+    setAmbientLyric(lyrics[0].jp || "", lyrics[0].zh || "", lyrics[1]?.jp || "");
+  }
+
+  const updateLyricByTime = (currentSec) => {
+    if (!lyrics.length) return;
+    let activeIdx = 0;
+    for (let i = 0; i < lyrics.length; i++) {
+      if (currentSec >= lyrics[i].time) {
+        activeIdx = i;
+      } else {
+        break;
+      }
+    }
+    const active = lyrics[activeIdx];
+    const nextItem = lyrics.slice(activeIdx + 1).find((item) => item.jp);
+    setAmbientLyric(active.jp || "", active.zh || "", nextItem?.jp || "");
+  };
+
+  const syncPlayState = (playing) => {
+    playBtn.textContent = playing ? "❚❚" : "▶";
+    vinyl?.classList.toggle("is-playing", playing);
+    lyricWave?.classList.toggle("is-playing", playing);
+    topMusicBtn?.classList.toggle("is-playing", playing);
+    if (topMusicLabel) {
+      topMusicLabel.textContent = playing ? "播放中" : "已暂停";
+    }
+  };
+
+  const togglePlay = async () => {
+    if (audio.paused) {
+      try {
+        await audio.play();
+        syncPlayState(true);
+      } catch {
+        showToast("音频加载中或暂不可用");
+      }
+    } else {
+      audio.pause();
+      syncPlayState(false);
+    }
+  };
+
+  playBtn.addEventListener("click", togglePlay);
+  topMusicBtn?.addEventListener("click", togglePlay);
+
+  // 从开屏「你好」点击进入主页时，自动轻柔起播
+  window.addEventListener("enterhome", async () => {
+    if (!audio.paused) return;
+    try {
+      await audio.play();
+      syncPlayState(true);
+    } catch {
+      syncPlayState(false);
+    }
+  });
+
+  audio.addEventListener("timeupdate", () => {
+    const cur = audio.currentTime || 0;
+    const dur = audio.duration || 0;
+    timeEl.textContent = `${formatTime(cur)} / ${formatTime(dur)}`;
+    if (dur > 0) {
+      progressFill.style.width = `${(cur / dur) * 100}%`;
+    }
+    updateLyricByTime(cur);
+  });
+
+  audio.addEventListener("loadedmetadata", () => {
+    timeEl.textContent = `${formatTime(0)} / ${formatTime(audio.duration)}`;
+  });
+
+  audio.addEventListener("error", () => {
+    // 若默认 ./assets/music.mp3 尚未放置，静默保留 UI 并允许本地选歌
+    syncPlayState(false);
+  });
+
+  progressBar?.addEventListener("click", (e) => {
+    if (!audio.duration) return;
+    const rect = progressBar.getBoundingClientRect();
+    const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+    audio.currentTime = ratio * audio.duration;
+  });
+
+  volSlider?.addEventListener("input", (e) => {
+    const val = Number(e.target.value);
+    audio.volume = Math.max(0, Math.min(1, val / 100));
+    volLabel.textContent = `VOL ${val}%`;
+  });
+}

@@ -52,6 +52,10 @@
 
       <div class="top-actions">
         <span class="live-clock" id="live-clock">--:--</span>
+        <button class="music-top-toggle" id="music-top-toggle" type="button" aria-label="开关背景音乐">
+          <span class="top-music-dot" id="top-music-dot">♪</span>
+          <span id="top-music-label">音乐</span>
+        </button>
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换昼夜模式">
           <span class="theme-icon" id="theme-icon">◐</span>
           <span class="theme-label" id="theme-label">夜览</span>
@@ -102,6 +106,21 @@
             <div class="hero-meta-bar">
               <span class="meta-status">ONLINE · 欢迎交流</span>
               <span class="meta-device-hint">DESKTOP & MOBILE</span>
+            </div>
+          </section>
+
+          <!-- 左下角：海盐双语歌词卡 -->
+          <section class="sidebar-lyric-card" id="sidebar-lyric-card" aria-label="同步歌词">
+            <div class="lyric-card-head">
+              <span class="lyric-card-title">LYRICS · コンパクトミラー</span>
+              <span class="lyric-wave" id="lyric-wave">
+                <i></i><i></i><i></i>
+              </span>
+            </div>
+            <div class="lyric-card-body" id="ambient-lyric-wrap">
+              <p class="ambient-lyric-line" id="ambient-lyric-line">コンパクトミラー</p>
+              <p class="ambient-lyric-sub" id="ambient-lyric-sub">kiwano</p>
+              <p class="ambient-lyric-next" id="ambient-lyric-next"></p>
             </div>
           </section>
         </aside>
@@ -188,18 +207,18 @@
       <div class="comm-sections">
         <div class="section-block">
           <div class="section-header">
-            <h2 class="section-title">技术服务 · SERVICES</h2>
-            <span class="section-line"></span>
-          </div>
-          <div class="info-cards-grid" id="support-cards"></div>
-        </div>
-
-        <div class="section-block">
-          <div class="section-header">
             <h2 class="section-title">项目展示 · PROJECTS</h2>
             <span class="section-line"></span>
           </div>
           <div class="project-rows" id="support-projects"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-header">
+            <h2 class="section-title">定制化服务 · CUSTOM</h2>
+            <span class="section-line"></span>
+          </div>
+          <div class="custom-service-bar" id="support-custom"></div>
         </div>
       </div>
     </section>
@@ -216,6 +235,9 @@
 
   <!-- 复制成功提示 -->
   <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+
+  <!-- 全局轻柔背景音乐播放器（默认低音量） -->
+  <audio id="bg-audio" preload="metadata" loop></audio>
 
   <!-- 项目详情弹窗 -->
   <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>

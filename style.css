@@ -244,6 +244,124 @@ body.is-intro-active .reveal {
   transition: background 0.6s ease;
 }
 
+/* 左下角：海盐双语歌词卡 */
+.sidebar-col {
+  position: sticky;
+  top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sidebar-lyric-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px 22px;
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lyric-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--divider);
+}
+
+.lyric-card-title {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.lyric-wave {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.lyric-wave i {
+  display: block;
+  width: 1.5px;
+  height: 5px;
+  border-radius: 2px;
+  background: var(--accent);
+  opacity: 0.7;
+  animation: waveBar 1.2s ease-in-out infinite;
+  animation-play-state: paused;
+}
+
+.lyric-wave i:nth-child(2) {
+  height: 11px;
+  animation-delay: 0.25s;
+}
+
+.lyric-wave i:nth-child(3) {
+  height: 7px;
+  animation-delay: 0.5s;
+}
+
+.lyric-wave.is-playing i {
+  animation-play-state: running;
+}
+
+@keyframes waveBar {
+  0%, 100% { transform: scaleY(0.45); opacity: 0.55; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+.lyric-card-body {
+  min-height: 92px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  transition:
+    opacity 0.45s var(--ease-editorial),
+    transform 0.45s var(--ease-editorial);
+}
+
+.lyric-card-body.is-switching {
+  opacity: 0.15;
+  transform: translateY(4px);
+}
+
+.ambient-lyric-line {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.ambient-lyric-sub {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.ambient-lyric-next {
+  margin-top: 4px;
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  color: var(--text-muted);
+  opacity: 0.65;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 /* 慵懒缓慢上浮的海盐小气泡 */
 .sea-salt-bubbles {
   position: fixed;
@@ -318,10 +436,7 @@ body.is-intro-active .reveal {
   align-items: start;
 }
 
-.sidebar-col {
-  position: sticky;
-  top: 32px;
-}
+/* 左侧列已在上方与歌词卡一起定义 */
 
 .content-col {
   display: flex;
@@ -339,7 +454,9 @@ body.is-intro-active .reveal {
 .info-card,
 .showcase-card,
 .project-row,
+.custom-service-bar,
 .theme-toggle,
+.music-top-toggle,
 .back-hub-btn,
 .trait-pill {
   background: var(--bg-surface);
@@ -355,6 +472,7 @@ body.is-intro-active .reveal {
 .showcase-card:hover,
 .project-row:hover,
 .theme-toggle:hover,
+.music-top-toggle:hover,
 .back-hub-btn:hover,
 .trait-pill:hover {
   background: var(--bg-surface-hover);
@@ -489,6 +607,11 @@ body.is-intro-active .reveal {
 .view-panel.is-entering .hero-card {
   opacity: 0;
   animation: revealUp 0.6s var(--ease-editorial) 0.04s forwards;
+}
+
+.view-panel.is-entering .sidebar-lyric-card {
+  opacity: 0;
+  animation: revealUp 0.62s var(--ease-editorial) 0.14s forwards;
 }
 
 .view-panel.is-entering .hub-card,
@@ -787,6 +910,8 @@ body.is-intro-active .reveal {
 }
 
 .showcase-frame img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -978,6 +1103,67 @@ body.is-intro-active .reveal {
 
 .project-row:hover .project-row-arrow {
   transform: translateX(4px);
+}
+
+/* 技术支持：定制化服务横向轻卡片 */
+.custom-service-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 22px 24px;
+  border-radius: var(--radius-lg);
+}
+
+.custom-service-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 240px;
+  flex: 1;
+}
+
+.custom-service-title {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.custom-service-desc {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.custom-service-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.custom-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-pill);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: all 0.24s var(--ease-editorial);
+}
+
+.custom-copy-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-2px);
 }
 
 /* ==========================================================================
@@ -1351,7 +1537,8 @@ body.is-intro-active .reveal {
   font-variant-numeric: tabular-nums;
 }
 
-.theme-toggle {
+.theme-toggle,
+.music-top-toggle {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1367,10 +1554,15 @@ body.is-intro-active .reveal {
   transition: all 0.25s var(--ease-editorial);
 }
 
-.theme-toggle:hover {
+.theme-toggle:hover,
+.music-top-toggle:hover {
   border-color: var(--border-strong);
   color: var(--text-primary);
   transform: translateY(-1px);
+}
+
+.music-top-toggle.is-playing .top-music-dot {
+  color: var(--accent);
 }
 
 /* 主名片卡片 */
@@ -1707,6 +1899,109 @@ body.is-intro-active .reveal {
 .vinyl-spin {
   display: inline-block;
   animation: spin 5s linear infinite;
+  animation-play-state: paused;
+}
+
+.vinyl-spin.is-playing {
+  animation-play-state: running;
+  color: var(--accent);
+}
+
+/* 卡片内极简音乐控制器 */
+.curation-card.is-music-card {
+  gap: 10px;
+}
+
+.music-controls {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.music-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.music-play-btn {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-pill);
+  color: var(--text-primary);
+  font-size: 10px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: all 0.22s var(--ease-editorial);
+}
+
+.music-play-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.music-progress {
+  flex: 1;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--bg-pill-hover);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.music-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--gold), var(--accent));
+  transition: width 0.15s linear;
+}
+
+.music-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.music-vol-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.music-vol-slider {
+  width: 48px;
+  height: 3px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.music-pick-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.music-pick-btn:hover {
+  color: var(--accent);
 }
 
 @keyframes spin {
