@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>薄荷猫猫 · 个人档案</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="is-intro-active">
+  <!-- 纸张噪点纹理层 -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <!-- 背景柔光氛围 + 慵懒海盐气泡 -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="sea-salt-bubbles" aria-hidden="true">
+    <span class="bubble b-1"></span>
+    <span class="bubble b-2"></span>
+    <span class="bubble b-3"></span>
+    <span class="bubble b-4"></span>
+    <span class="bubble b-5"></span>
+    <span class="bubble b-6"></span>
+  </div>
+
+  <!-- 开屏序幕：你好 -->
+  <div class="intro-overlay" id="intro-overlay" role="button" tabindex="0" aria-label="点击任意位置继续进入主页">
+    <div class="intro-inner">
+      <h1 class="intro-greeting" id="intro-greeting">你好</h1>
+      <p class="intro-hint" id="intro-hint">点击空白继续</p>
+    </div>
+  </div>
+
+  <main class="page-shell">
+    <!-- 顶部策展档案栏 -->
+    <header class="top-bar">
+      <div class="top-left">
+        <button class="back-hub-btn" id="back-hub-btn" type="button" hidden>
+          <span>←</span>
+          <span>目录</span>
+        </button>
+        <div class="archive-tag" id="archive-tag">
+          <span class="pulse-dot"></span>
+          <span id="archive-id">ARCHIVE · NO. 01</span>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <span class="live-clock" id="live-clock">--:--</span>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换昼夜模式">
+          <span class="theme-icon" id="theme-icon">◐</span>
+          <span class="theme-label" id="theme-label">夜览</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 视图 0：三选一目录大厅 -->
+    <section class="view-panel hub-view is-active" id="view-hub" aria-label="主目录">
+      <div class="hub-header">
+        <p class="hub-kicker" id="hub-kicker">INDEX · 请选择浏览板块</p>
+        <h2 class="hub-title" id="hub-title">你想了解哪一部分？</h2>
+      </div>
+
+      <div class="hub-grid" id="hub-grid"></div>
+    </section>
+
+    <!-- 视图 1：我的自介（双端自适应双栏画廊） -->
+    <section class="view-panel" id="view-about" aria-label="我的自介" hidden>
+      <div class="desktop-grid">
+        <!-- 左侧：个人名片导览区 -->
+        <aside class="sidebar-col">
+          <section class="hero-card">
+            <span class="lazy-stamp" aria-hidden="true">SEA SALT · LAZY</span>
+            <div class="hero-identity">
+              <div class="avatar-frame" id="avatar-frame">
+                <div class="avatar-art" id="avatar-art">
+                  <div class="art-orb orb-1"></div>
+                  <div class="art-orb orb-2"></div>
+                  <span class="avatar-monogram" id="avatar-monogram">A</span>
+                </div>
+                <img id="avatar-img" class="avatar-img" alt="个人头像" hidden />
+              </div>
+
+              <div class="hero-titles">
+                <div class="name-row">
+                  <h1 class="display-name" id="display-name">你的名字</h1>
+                  <span class="handle-badge" id="handle-badge">@your.handle</span>
+                </div>
+                <p class="subtitle" id="subtitle">数字游民 · 视觉探索者 · 上海</p>
+              </div>
+            </div>
+
+            <blockquote class="manifesto" id="manifesto">
+              “在秩序与灵感之间收集微光，把日常过成一场缓慢的展览。”
+            </blockquote>
+
+            <div class="hero-meta-bar">
+              <span class="meta-status">ONLINE · 欢迎交流</span>
+              <span class="meta-device-hint">DESKTOP & MOBILE</span>
+            </div>
+          </section>
+        </aside>
+
+        <!-- 右侧：属性、切片与链接展区 -->
+        <div class="content-col">
+          <section class="section-block">
+            <div class="section-header">
+              <h2 class="section-title">个人属性 · ATTRIBUTES</h2>
+              <span class="section-line"></span>
+            </div>
+            <div class="trait-cloud" id="trait-cloud"></div>
+            <div class="spectrum-grid" id="spectrum-grid"></div>
+          </section>
+
+          <section class="section-block">
+            <div class="section-header">
+              <h2 class="section-title">当下切片 · CURATION</h2>
+              <span class="section-line"></span>
+            </div>
+            <div class="curation-grid" id="curation-grid"></div>
+          </section>
+
+          <section class="section-block">
+            <div class="section-header">
+              <h2 class="section-title">坐标与连接 · PORTALS</h2>
+              <span class="section-line"></span>
+            </div>
+            <nav class="links-list" id="links-list" aria-label="社交与个人链接"></nav>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 视图 2：稿件相关 -->
+    <section class="view-panel" id="view-commissions" aria-label="稿件相关" hidden>
+      <div class="subpage-header">
+        <div class="subpage-titles">
+          <h1 class="subpage-title" id="comm-title">稿件相关</h1>
+          <p class="subpage-desc" id="comm-desc">关于约稿、创作方向与合作流程的说明</p>
+        </div>
+        <span class="status-pill" id="comm-status">当前可接稿</span>
+      </div>
+
+      <div class="comm-sections">
+        <div class="section-block">
+          <div class="section-header">
+            <h2 class="section-title">约稿说明 · GUIDELINES</h2>
+            <span class="section-line"></span>
+          </div>
+          <div class="info-cards-grid" id="comm-cards"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-header">
+            <h2 class="section-title">单主展示 · CLIENT SHOWCASE</h2>
+            <span class="section-line"></span>
+          </div>
+          <div class="showcase-grid" id="comm-showcases"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 视图 3：技术支持 -->
+    <section class="view-panel support-view" id="view-support" aria-label="技术支持" hidden>
+      <!-- 视差滚动背景景深层 -->
+      <div class="support-parallax-bg" id="support-parallax-bg" aria-hidden="true">
+        <div class="px-layer px-grid" data-depth="0.03" data-scroll-y="0.12"></div>
+        <div class="px-layer px-watermark" data-depth="0.04" data-scroll-y="0.22">SUPPORT</div>
+        <div class="px-layer px-ring px-ring-1" data-depth="0.06" data-scroll-y="-0.18"></div>
+        <div class="px-layer px-ring px-ring-2" data-depth="0.1" data-scroll-y="0.28"></div>
+      </div>
+
+      <div class="support-hero px-scroll" data-scroll-speed="-0.12">
+        <div class="subpage-header">
+          <div class="subpage-titles">
+            <h1 class="subpage-title" id="support-title">技术支持</h1>
+            <p class="subpage-desc" id="support-desc">技术能力范围、问题排查与协作支持</p>
+          </div>
+          <span class="status-pill" id="support-status">随时沟通</span>
+        </div>
+      </div>
+
+      <div class="comm-sections">
+        <div class="section-block">
+          <div class="section-header">
+            <h2 class="section-title">技术服务 · SERVICES</h2>
+            <span class="section-line"></span>
+          </div>
+          <div class="info-cards-grid" id="support-cards"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-header">
+            <h2 class="section-title">项目展示 · PROJECTS</h2>
+            <span class="section-line"></span>
+          </div>
+          <div class="project-rows" id="support-projects"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 底部落款 -->
+    <footer class="footer-seal">
+      <div class="seal-left">
+        <span class="seal-mark">✦</span>
+        <span id="footer-note">Crafted with quiet curiosity</span>
+      </div>
+      <div class="seal-right" id="footer-year">© 2026</div>
+    </footer>
+  </main>
+
+  <!-- 复制成功提示 -->
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制到剪贴板</div>
+
+  <!-- 项目详情弹窗 -->
+  <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <article class="modal-sheet">
+      <button class="modal-close" id="modal-close" type="button" aria-label="关闭详情">✕</button>
+      <div class="modal-cover" id="modal-cover"></div>
+      <div class="modal-body">
+        <div class="modal-meta-top">
+          <span class="showcase-tag" id="modal-tag">技术栈</span>
+          <span class="modal-slot" id="modal-slot">PROJECT · 01</span>
+        </div>
+        <h2 class="modal-title" id="modal-title">项目名称</h2>
+        <p class="modal-summary" id="modal-summary">项目简介</p>
+        <div class="modal-detail-block">
+          <h3 class="modal-block-label">项目详情 · DETAILS</h3>
+          <p class="modal-detail-text" id="modal-detail-text"></p>
+          <ul class="info-card-list" id="modal-highlights"></ul>
+        </div>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </article>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
