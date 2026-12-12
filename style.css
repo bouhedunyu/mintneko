@@ -2199,6 +2199,24 @@ body.is-intro-active .reveal {
   }
 }
 
+@media (max-width: 768px) {
+  /* 手机端减负：关闭 SVG 噪点滤镜并减少气泡合成开销，保证音乐流畅与高帧率 */
+  .grain-overlay,
+  .b-4,
+  .b-5,
+  .b-6 {
+    display: none;
+  }
+
+  .bubble {
+    box-shadow: none;
+  }
+
+  :root {
+    --glass-blur: blur(4px);
+  }
+}
+
 @media (max-width: 640px) {
   .project-row {
     flex-direction: column;
