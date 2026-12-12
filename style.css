@@ -121,6 +121,7 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -1017,6 +1018,7 @@ body.is-intro-active .reveal {
 }
 
 .project-row-media {
+  position: relative;
   flex: 0 0 300px;
   width: 300px;
   aspect-ratio: 16 / 10;
@@ -2207,13 +2209,30 @@ body.is-intro-active .reveal {
     flex: none;
     width: 100%;
   }
+
+  .project-row-media img {
+    height: 100%;
+    transform: none !important;
+  }
 }
 
 /* 移动端适配 */
 @media (max-width: 560px) {
   .page-shell {
-    padding: 24px 16px 48px;
-    gap: 26px;
+    padding: 20px 16px 44px;
+    gap: 24px;
+  }
+
+  .top-bar {
+    gap: 8px;
+  }
+
+  .top-actions {
+    gap: 8px;
+  }
+
+  .live-clock {
+    display: none;
   }
 
   .hero-card {
@@ -2233,5 +2252,13 @@ body.is-intro-active .reveal {
   .support-view .info-cards-grid,
   .showcase-grid {
     grid-template-columns: 1fr;
+  }
+
+  .custom-service-bar {
+    padding: 18px;
+  }
+
+  .music-vol-slider {
+    width: 42px;
   }
 }
