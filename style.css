@@ -363,6 +363,38 @@ body.is-intro-active .reveal {
   text-overflow: ellipsis;
 }
 
+/* 轻量纯 CSS 背景底纹（海盐微点阵 + 极淡斜向丝纹，零性能开销） */
+.bg-pattern {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(rgba(27, 150, 190, 0.14) 1px, transparent 1px),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(24, 25, 28, 0.016) 0px,
+      rgba(24, 25, 28, 0.016) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+  background-size: 28px 28px, auto;
+  mask-image: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0.85) 20%, transparent 92%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0.85) 20%, transparent 92%);
+}
+
+[data-theme="dark"] .bg-pattern {
+  background-image:
+    radial-gradient(rgba(76, 194, 230, 0.16) 1px, transparent 1px),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.018) 0px,
+      rgba(255, 255, 255, 0.018) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+}
+
 /* 慵懒缓慢上浮的海盐小气泡 */
 .sea-salt-bubbles {
   position: fixed;
